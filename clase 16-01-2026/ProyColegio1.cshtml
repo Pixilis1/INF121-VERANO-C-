@@ -1,0 +1,35 @@
+﻿/*
+ * Created by SharpDevelop.
+ * User: USUARIO
+ * Date: 16/1/2026
+ * Time: 11:06
+ * 
+ * To change this template use Tools | Options | Coding | Edit Standard Headers.
+ */
+using System;
+
+namespace ProyColegio1
+{
+	/// <summary>
+	/// Description of Estudiante.
+	/// </summary>
+	public class Estudiante:Persona
+	{
+		//ATRIBUTOS
+		private String rude;
+		
+		
+		//METODOS
+		public Estudiante():base()
+		{
+
+			this.rude="";
+		}
+		public Estudiante(String ci, String nom, String rude):base(ci,nom)
+		{
+
+			this.rude=rude;
+		}
+		
+	}
+}

@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\bin\Debug\net10.0\ProyRectangulo.exe
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\bin\Debug\net10.0\ProyRectangulo.deps.json
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\bin\Debug\net10.0\ProyRectangulo.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\bin\Debug\net10.0\ProyRectangulo.dll
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\bin\Debug\net10.0\ProyRectangulo.pdb
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.dll
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\refint\ProyRectangulo.dll
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.pdb
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ProyRectangulo.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Verano121 C#\clase 15-01-2026\ProyRectangulo\obj\Debug\net10.0\ref\ProyRectangulo.dll

@@ -1,0 +1,39 @@
+﻿/*
+ * Created by SharpDevelop.
+ * User: USUARIO
+ * Date: 21/1/2026
+ * Time: 11:03
+ * 
+ * To change this template use Tools | Options | Coding | Edit Standard Headers.
+ */
+using System;
+
+namespace ProyEquipoFutbol
+{
+	class Program
+	{
+		public static void Main(string[] args)
+		{
+			EquipoFutbol equipo1=new EquipoFutbol();
+			equipo1.mostrar();
+			/*  */
+			equipo1.leer();
+			equipo1.mostrar();
+			
+			EquipoFutbol equipo2=new EquipoFutbol("wisterman","bolivia",3);
+			equipo2.mostrar();
+				
+			Console.WriteLine("");
+			Jufador[] vec=new Jufador[2];
+			for(int k=0;k<2;k++)
+			{
+				Jufador aux=new Jufador("pepito","centra",17);
+				vec[k]=aux;
+			}
+			EquipoFutbol equipo3=new EquipoFutbol("oriente","bolivia",2,vec);
+			equipo3.mostrar();
+			
+			Console.ReadKey(true);
+		}
+	}
+}

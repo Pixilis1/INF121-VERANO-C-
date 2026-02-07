@@ -1,0 +1,81 @@
+﻿/*
+ * Created by SharpDevelop.
+ * User: USUARIO
+ * Date: 20/1/2026
+ * Time: 09:06
+ * 
+ * To change this template use Tools | Options | Coding | Edit Standard Headers.
+ */
+using System;
+
+namespace ProyCuerpoHumano
+{
+	/// <summary>
+	/// Description of CuerpoHumano.
+	/// </summary>
+	public class CuerpoHumano
+	{
+		//ATRIBUTOS
+		private double peso;
+		private int estatura;
+		private Cabeza cabecita=new Cabeza();
+		private Tronco tronquito=new Tronco();
+		private Extremidad extr1=new Extremidad();
+		private Extremidad extr2=new Extremidad();
+		private Extremidad extr3=new Extremidad();
+		private Extremidad extr4=new Extremidad();
+		//METODOS
+		public CuerpoHumano()
+		{
+			this.peso=60;
+			this.estatura=2;
+			this.cabecita=new Cabeza("redonda","negro");
+			this.tronquito=new Tronco(40);
+			this.extr1=new Extremidad("brazo derecho",40);
+			this.extr2=new Extremidad("brazo izquierdo",40);
+			this.extr3=new Extremidad("pierna derecha",70);
+			this.extr4=new Extremidad("pierna izquierda",70);
+		}
+		public CuerpoHumano(double p, int e)
+		{
+			this.peso=p;
+			this.estatura=e;
+		}
+		public void leer()
+		{
+			Console.WriteLine("****DATOS CUERPO HUMANO*****");
+			Console.WriteLine("Ingrese peso en kilos");
+			this.peso=double.Parse(Console.ReadLine());
+			Console.WriteLine("Ingrese la estatura en cm");
+			this.estatura=int.Parse(Console.ReadLine());
+			Console.WriteLine("_Ingrese datos de la cabeza:___");
+			this.cabecita.leer();
+			Console.WriteLine("_Ingrese datos del tronco:___");
+			this.tronquito.leer();
+			Console.WriteLine("_Ingrese datos de la etremidad1:___");
+			this.extr1.leer();
+			Console.WriteLine("_Ingrese datos de la etremidad2:___");
+			this.extr2.leer();
+			Console.WriteLine("_Ingrese datos de la etremidad3:___");
+			this.extr3.leer();
+			Console.WriteLine("_Ingrese datos de la etremidad4:___");
+			this.extr4.leer();
+		}
+		public void mostrar()
+		{
+			Console.WriteLine("**********MOSTRANDO CUERPO HUMANO**********");
+			Console.WriteLine("Peso: "+this.peso);
+			Console.WriteLine("Estatura: "+this.estatura);
+			this.cabecita.mostrar();
+			tronquito.mostrar();
+			this.extr1.mostrar();
+			this.extr2.mostrar();
+			this.extr3.mostrar();
+			this.extr4.mostrar();
+			Console.WriteLine("*******************************************");
+		}
+		public double getPeso(){return this.peso;}
+		public int getEstatura(){return this.estatura;}
+		public getCabecita(){return this.cabecita;}
+	}
+}

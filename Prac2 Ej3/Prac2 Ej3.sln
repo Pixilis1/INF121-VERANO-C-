@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineSystem", "CineSystem\CineSystem.csproj", "{F5B9E35F-E1C2-74BC-E422-FB098F1FA68E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5B9E35F-E1C2-74BC-E422-FB098F1FA68E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5B9E35F-E1C2-74BC-E422-FB098F1FA68E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5B9E35F-E1C2-74BC-E422-FB098F1FA68E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5B9E35F-E1C2-74BC-E422-FB098F1FA68E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B8BD37F-980C-42EA-8679-83D00B02EC47}
+	EndGlobalSection
+EndGlobal
